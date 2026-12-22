@@ -109,7 +109,7 @@ function render(H0) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Commit history since ${START_YEAR} drawn as a contour map, ${total} contributions">
 <title>Commit terrain</title>
 <style>@font-face{font-family:GM;src:url(data:font/woff2;base64,${font}) format('woff2')}
-.m{font:500 13px GM,ui-monospace,monospace;fill:#8a8892;letter-spacing:.6px}.h{font:500 13px GM,ui-monospace,monospace;fill:#f2f0ec;letter-spacing:1.6px}.p{font:500 13px GM,ui-monospace,monospace;fill:#ff6a3d}
+.m{font:500 18px GM,ui-monospace,monospace;fill:#8a8892;letter-spacing:.6px}.h{font:500 18px GM,ui-monospace,monospace;fill:#f2f0ec;letter-spacing:1.6px}.p{font:500 18px GM,ui-monospace,monospace;fill:#ff6a3d}
 .iso{fill:none;stroke:#ff6a3d;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:10 12}
 .ring{fill:none;stroke:rgba(255,106,61,.45);stroke-width:1.6}
 </style>
@@ -127,3 +127,6 @@ const svg = render(heightMap(days));
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, svg);
 console.log('wrote', OUT, svg.length, 'bytes');
+
+const { build } = await import('./dashboard.mjs');
+await build({ days, login: LOGIN, startYear: START_YEAR, out: path.join(path.dirname(OUT), 'dashboard.svg') });
