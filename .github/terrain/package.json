@@ -1,0 +1,9 @@
+{
+  "name": "commit-terrain",
+  "private": true,
+  "description": "Nightly pipeline: GitHub contributions -> height map -> contour SVG",
+  "dependencies": {
+    "d3-contour": "^4.0.2",
+    "d3-geo": "^3.1.1"
+  }
+}
