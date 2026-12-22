@@ -32,6 +32,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/terrain.svg
-          git diff --cached --quiet || git commit -m "Rebuild commit terrain"
+          git add assets/terrain.svg assets/dashboard.svg
+          git diff --cached --quiet || git commit -m "Refresh dashboard and terrain"
           git push
