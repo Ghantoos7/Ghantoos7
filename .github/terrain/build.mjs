@@ -110,13 +110,13 @@ function render(H0) {
 <title>Commit terrain</title>
 <style>@font-face{font-family:GM;src:url(data:font/woff2;base64,${font}) format('woff2')}
 .m{font:500 13px GM,ui-monospace,monospace;fill:#8a8892;letter-spacing:.6px}.h{font:500 13px GM,ui-monospace,monospace;fill:#f2f0ec;letter-spacing:1.6px}.p{font:500 13px GM,ui-monospace,monospace;fill:#ff6a3d}
-.iso{fill:none;stroke:#ff6a3d;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:10 12;animation:f 1.8s linear infinite}
-@keyframes f{to{stroke-dashoffset:-44}}.ring{fill:none;stroke:#ff6a3d;stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:p 2.4s ease-out infinite}
-@keyframes p{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(2.8)}}@media (prefers-reduced-motion:reduce){.iso,.ring{animation:none}}</style>
+.iso{fill:none;stroke:#ff6a3d;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:10 12}
+.ring{fill:none;stroke:rgba(255,106,61,.45);stroke-width:1.6}
+</style>
 <defs><clipPath id="c"><rect width="${W}" height="${H}" rx="16"/></clipPath><clipPath id="pl"><rect y="0" width="${W}" height="${ph}"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="${W}" height="${H}" fill="#09090a"/>
 <g transform="translate(0 ${top})"><g clip-path="url(#pl)">${bands}<path d="${iso}" fill="none" stroke="rgba(255,106,61,.3)" stroke-width="2"/><path d="${iso}" class="iso"/></g>
-<circle class="ring" cx="${r1(px)}" cy="${r1(py)}" r="7"/><circle cx="${r1(px)}" cy="${r1(py)}" r="6" fill="#09090a" stroke="#ff6a3d" stroke-width="2"/>
+<circle class="ring" cx="${r1(px)}" cy="${r1(py)}" r="13"/><circle cx="${r1(px)}" cy="${r1(py)}" r="6" fill="#09090a" stroke="#ff6a3d" stroke-width="2"/>
 <text x="${r1(lx)}" y="${r1(Math.max(14, py - 12))}" text-anchor="${anchor}" class="p" paint-order="stroke" stroke="#09090a" stroke-width="4">${plabel}</text></g>
 <text x="32" y="33" class="h">COMMIT TERRAIN</text><text x="${W - 32}" y="33" text-anchor="end" class="m">${total.toLocaleString('en-US')} contributions since ${START_YEAR} · rebuilt ${updated}</text>
 ${ticks}</g></svg>`;
