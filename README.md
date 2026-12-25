@@ -2,7 +2,7 @@
 
 I'm a data engineer. I build the pipelines that move data out of source systems and into a warehouse, and model it in SQL for analytics. Currently doing an MSc in Data Science at LAU.
 
-<img src="assets/stack.svg" width="100%" alt="Stack: Python, SQL, Spark, Kafka, Airflow, AWS, GCP, BigQuery, Docker">
+<img src="assets/stack.svg" width="100%" alt="Stack: Python, SQL, Spark, dbt, Airflow, AWS, GCP, BigQuery, Docker">
 
 <img src="assets/dashboard.svg" width="100%" alt="GitHub dashboard: contributions, best day, longest streak, public repos, busiest weekday, language mix and top months">
 
